@@ -1,6 +1,6 @@
 # Scientific Entity Recognition & Knowledge Graph Construction
 
-> **UTS AI Capstone Project — Assignment 3**  
+> **UTS AI Capstone Project**  
 > Named Entity Recognition on the SciERC corpus using Rule-based, BERT, and SciBERT models, followed by knowledge-graph construction from extracted entities and relations.
 
 ---
