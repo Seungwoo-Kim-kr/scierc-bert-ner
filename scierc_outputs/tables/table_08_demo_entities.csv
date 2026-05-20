@@ -1,0 +1,26 @@
+demo_id,sentence,entity_text,entity_type,start_token,end_token
+demo_01,We propose a novel neural network architecture for named entity recognition that achieves state-of-the-art F1 score on the CoNLL-2003 dataset.,neural network architecture,Method,4,6
+demo_01,We propose a novel neural network architecture for named entity recognition that achieves state-of-the-art F1 score on the CoNLL-2003 dataset.,named entity recognition,Task,8,10
+demo_01,We propose a novel neural network architecture for named entity recognition that achieves state-of-the-art F1 score on the CoNLL-2003 dataset.,F1 score,Metric,14,15
+demo_01,We propose a novel neural network architecture for named entity recognition that achieves state-of-the-art F1 score on the CoNLL-2003 dataset.,CoNLL-2003 dataset.,Material,18,19
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,BERT,Method,0,0
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,cross-entropy,Method,4,4
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,information extraction,Task,10,11
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,SciERC,Material,14,14
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,ACE 2005.,Material,16,17
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,transformer encoder,Method,1,2
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,multi-head attention and,Method,4,6
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,feed-forward layers,Method,7,8
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,contextual embeddings,Task,11,12
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,relation classification.,Task,14,15
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,SciBERT,Method,0,0
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,entity classification,Task,2,3
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,relation extraction,Task,5,6
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,scientific text,Material,8,9
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,domain-specific pre-training,Method,12,13
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,Semantic Scholar corpus.,Material,16,18
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.",model,Generic,1,1
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.","precision, recall,",Metric,5,6
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.",F1 score,Metric,8,9
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.",SciERC dataset,Material,12,13
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.",entity,OtherScientificTerm,19,19

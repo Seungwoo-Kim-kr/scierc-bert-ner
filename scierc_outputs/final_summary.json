@@ -1,0 +1,89 @@
+{
+  "config": {
+    "seed": 42,
+    "scibert_checkpoint": "allenai/scibert_scivocab_uncased",
+    "bert_checkpoint": "bert-base-uncased",
+    "max_length": 128,
+    "num_epochs": 5,
+    "batch_size": 32,
+    "scibert_lr": 2e-05,
+    "bert_lr": 3e-05,
+    "warmup_ratio": 0.1,
+    "lr_scheduler_type": "cosine",
+    "label_smoothing": 0.0
+  },
+  "dataset_sizes": {
+    "dev": 275,
+    "test": 551,
+    "train": 1861
+  },
+  "overlap_summary": [
+    {
+      "split": "dev",
+      "before": 811,
+      "after": 804,
+      "removed": 7
+    },
+    {
+      "split": "test",
+      "before": 1685,
+      "after": 1665,
+      "removed": 20
+    },
+    {
+      "split": "train",
+      "before": 5598,
+      "after": 5537,
+      "removed": 61
+    }
+  ],
+  "model_metrics": {
+    "Rule-based": {
+      "precision": 0.0534,
+      "recall": 0.021,
+      "entity_f1": 0.0302,
+      "gold_total": 1665,
+      "pred_total": 655,
+      "correct": 35
+    },
+    "BERT": {
+      "precision": 0.585,
+      "recall": 0.5821,
+      "entity_f1": 0.5835,
+      "gold_total": 1419,
+      "pred_total": 1412,
+      "correct": 826
+    },
+    "SciBERT": {
+      "precision": 0.5699,
+      "recall": 0.5711,
+      "entity_f1": 0.5705,
+      "gold_total": 1420,
+      "pred_total": 1423,
+      "correct": 811
+    }
+  },
+  "token_f1s": {
+    "Rule-based": 0.0,
+    "BERT": 0.5420819490586933,
+    "SciBERT": 0.5260243632336656
+  },
+  "graph_summary": {
+    "train_nodes": 3997,
+    "train_edges": 3171,
+    "test_nodes": 1665,
+    "test_edges": 974,
+    "num_communities": 1367,
+    "relation_types": {
+      "USED-FOR": 1690,
+      "CONJUNCTION": 400,
+      "EVALUATE-FOR": 313,
+      "HYPONYM-OF": 298,
+      "PART-OF": 179,
+      "FEATURE-OF": 173,
+      "COMPARE": 166
+    }
+  },
+  "demo_count": 5,
+  "demo_graphs_saved": 5
+}

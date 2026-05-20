@@ -1,0 +1,2 @@
+model,FN,FP,wrong_type,gold_total,fn_rate_pct
+SciBERT,456,459,153,1420,32.1

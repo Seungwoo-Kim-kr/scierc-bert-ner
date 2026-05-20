@@ -1,0 +1,4 @@
+split,sentences,entities,Generic,Task,Material,OtherScientificTerm,Method,Metric
+dev,275,804,147,127,70,209,213,38
+test,551,1665,239,262,155,512,426,71
+train,1861,5537,947,886,532,1512,1429,231

@@ -1,0 +1,4 @@
+model,token_f1,precision,recall,entity_f1,gold_total,pred_total,correct
+Rule-based,0.0,0.0534,0.021,0.0302,1665,655,35
+BERT,0.5421,0.585,0.5821,0.5835,1419,1412,826
+SciBERT,0.526,0.5699,0.5711,0.5705,1420,1423,811

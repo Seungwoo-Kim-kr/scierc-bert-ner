@@ -1,0 +1,2 @@
+train_nodes,train_edges,test_nodes,test_edges,num_communities,relation_types
+3997,3171,1665,974,1367,"{'USED-FOR': 1690, 'CONJUNCTION': 400, 'EVALUATE-FOR': 313, 'HYPONYM-OF': 298, 'PART-OF': 179, 'FEATURE-OF': 173, 'COMPARE': 166}"

@@ -1,0 +1,6 @@
+demo_id,sentence,num_entities,num_nodes,num_edges,graph_saved
+demo_01,We propose a novel neural network architecture for named entity recognition that achieves state-of-the-art F1 score on the CoNLL-2003 dataset.,4,4,6,True
+demo_02,BERT is fine-tuned using cross-entropy loss and evaluated on multiple information extraction benchmarks including SciERC and ACE 2005.,5,5,10,True
+demo_03,The transformer encoder uses multi-head attention and feed-forward layers to learn contextual embeddings for relation classification.,5,5,10,True
+demo_04,SciBERT improves entity classification and relation extraction on scientific text by leveraging domain-specific pre-training on the Semantic Scholar corpus.,6,6,15,True
+demo_05,"The model is evaluated using precision, recall, and F1 score on the SciERC dataset which contains annotations for six entity types.",5,5,10,True

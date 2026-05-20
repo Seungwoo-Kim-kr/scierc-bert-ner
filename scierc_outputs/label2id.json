@@ -1,0 +1,15 @@
+{
+  "B-Generic": 0,
+  "B-Material": 1,
+  "B-Method": 2,
+  "B-Metric": 3,
+  "B-OtherScientificTerm": 4,
+  "B-Task": 5,
+  "I-Generic": 6,
+  "I-Material": 7,
+  "I-Method": 8,
+  "I-Metric": 9,
+  "I-OtherScientificTerm": 10,
+  "I-Task": 11,
+  "O": 12
+}
